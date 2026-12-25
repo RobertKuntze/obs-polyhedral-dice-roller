@@ -1,0 +1,4 @@
+# Optional developer dependencies (only needed to customize/regenerate PNG sprites).
+# End users of OBS Studio do NOT need Python installed — all PNG assets are pre-rendered in assets/.
+Pillow>=10.0.0
+pycairo>=1.24.0
