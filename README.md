@@ -1,3 +1,6 @@
+FULL SLOP AHEAD, FULLY WRITTEN BY GEMINI NEON
+
+
 # OBS Polyhedral Dice Roller (`d4` – `d100`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
